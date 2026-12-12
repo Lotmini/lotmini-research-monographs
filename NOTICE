@@ -1,0 +1,47 @@
+# NOTICE
+
+**Lotmini Research — Systems Monograph Series (#01–#03)**
+
+Copyright © 2026 James Lokman (*Lokman S. L. Man*) · ORCID [0009-0006-9131-6546](https://orcid.org/0009-0006-9131-6546)
+Lotmini Research, Hong Kong SAR China
+
+This notice supplements the [LICENSE](LICENSE) file, which is the unmodified
+Creative Commons Attribution 4.0 International (CC BY 4.0) legal code.
+
+## What the license covers
+
+The CC BY 4.0 license applies to the **text and figures** of the following works,
+as published in this repository and on Zenodo:
+
+| Work | Publication |
+|---|---|
+| Monograph #01 — J. Lokman's STCC Loop: Trademark & Provenance Monograph | [doi:10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) |
+| Monograph #02 — The True Dual-Engine Autonomous Project Management Model | [doi:10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177) |
+| Monograph #03 — Self-Reinforcing Dual-Engine CRM Architecture | [doi:10.5281/zenodo.25138283](https://doi.org/10.5281/zenodo.25138283) |
+
+You may share and adapt this material, including commercially, provided you give
+appropriate credit, link to the license, and indicate whether changes were made.
+
+## Trademark carve-out
+
+CC BY 4.0 licenses **copyright only**. It does **not** grant trademark or brand
+rights. The following marks are trademarks of James Lokman and remain reserved:
+
+- **STCC Loop™**
+- **J. Lokman's STCC Loop™**
+- **Lotmini STCC™**
+- **CaptainFlos OS™**
+- **Chloris OS™**
+- **Lotmini OS™**
+
+Redistributing or adapting the text does not grant permission to use these marks
+as the branding of a product, service, or derivative work, nor to imply endorsement,
+affiliation, or official status.
+
+## Suggested attribution
+
+> Lokman, J. (2026). *J. Lokman's STCC Loop — Trademark & Provenance Monograph*
+> (Version 5.0). Lotmini Research. https://doi.org/10.5281/zenodo.25137986
+
+Machine-readable citations are provided in [`CITATION.cff`](CITATION.cff) and
+[`citations/lotmini-research-monographs.bib`](citations/lotmini-research-monographs.bib).

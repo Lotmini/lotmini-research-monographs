@@ -211,7 +211,8 @@ The avatar is not a standalone mark and is never presented outside **CaptainFlos
 lotmini-research-monographs/
 ├── README.md                                  <- this file
 ├── CITATION.cff                               <- GitHub citation metadata
-├── LICENSE                                    <- CC BY 4.0
+├── LICENSE                                    <- CC BY 4.0 (unmodified legal code)
+├── NOTICE                                     <- copyright + trademark carve-out
 ├── PROVENANCE.md                              <- DOI <-> file integrity record
 ├── citations/
 │   └── lotmini-research-monographs.bib        <- all three BibTeX entries
@@ -239,6 +240,10 @@ whether changes were made.
 The trademarks and brand marks named in the monographs — **STCC Loop™**, **J. Lokman's STCC Loop™**,
 **Lotmini STCC™**, **CaptainFlos OS™**, **Chloris OS™**, **Lotmini OS™** — are excepted from the CC BY
 grant. The license grants copyright permissions in the text; it does not grant trademark rights.
+
+Copyright and trademark details — including the reserved marks and suggested attribution string —
+are recorded in [`NOTICE`](NOTICE). The [`LICENSE`](LICENSE) file is the unmodified CC BY 4.0 legal
+code, matching the [canonical text](https://creativecommons.org/licenses/by/4.0/legalcode).
 
 ---
 
