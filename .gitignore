@@ -1,0 +1,18 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Never commit credentials or environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Build / scratch
+*.tmp
+tmp_*

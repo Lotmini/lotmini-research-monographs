@@ -1,0 +1,76 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the specific monograph you relied on, using the metadata below."
+title: "Lotmini Research — Systems Monograph Series (#01–#03)"
+abstract: >-
+  Three product-agnostic systems monographs formalizing pre-mutation write governance for
+  human–AI collaboration inside live structured workspaces. Monograph #01 specifies J. Lokman's
+  STCC Loop™ as a six-state deterministic automaton with one mandatory pre-mutation write gate and
+  states its collision-safe intellectual property provenance. Monograph #02 formalizes the True
+  Dual-Engine model, separating deterministic Flow Pulse telemetry in native formula physics from
+  scope-locked Lotmini STCC™ cognitive governance. Monograph #03 closes the loop with a
+  self-reinforcing CRM architecture coupling rotational-thermal PPP / T-PPP telemetry to gated
+  agentic interventions.
+type: report
+authors:
+  - family-names: Lokman
+    given-names: James
+    name-particle: ""
+    name-suffix: ""
+    orcid: "https://orcid.org/0009-0006-9131-6546"
+    affiliation: "Lotmini Research"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+keywords:
+  - STCC Loop™
+  - J. Lokman's STCC Loop™
+  - Lotmini STCC™
+  - See Think Care Commit
+  - pre-mutation write gate
+  - finite-state machine
+  - dual-engine architecture
+  - Flow Pulse
+  - human–AI write governance
+  - dual-engine CRM
+  - Lotmini Research
+references:
+  - type: report
+    title: "J. Lokman's STCC Loop — Trademark & Provenance Monograph (Version 5.0)"
+    authors:
+      - family-names: Lokman
+        given-names: James
+        orcid: "https://orcid.org/0009-0006-9131-6546"
+    institution:
+      name: "Lotmini Research"
+    year: 2026
+    month: 12
+    number: "01"
+    doi: "10.5281/zenodo.25137986"
+    url: "https://doi.org/10.5281/zenodo.25137986"
+  - type: report
+    title: "The True Dual-Engine Autonomous Project Management Model (Version 5.0)"
+    authors:
+      - family-names: Lokman
+        given-names: James
+        orcid: "https://orcid.org/0009-0006-9131-6546"
+    institution:
+      name: "Lotmini Research"
+    year: 2026
+    month: 12
+    number: "02"
+    doi: "10.5281/zenodo.25138177"
+    url: "https://doi.org/10.5281/zenodo.25138177"
+  - type: report
+    title: >-
+      Self-Reinforcing Dual-Engine CRM Architecture: Coupling Deterministic Rotational-Thermal
+      Telemetry (PPP / T-PPP) with Pre-Mutation Agentic Governance (STCC Loop) — Version 4.0
+    authors:
+      - family-names: Lokman
+        given-names: James
+        orcid: "https://orcid.org/0009-0006-9131-6546"
+    institution:
+      name: "Lotmini Research"
+    year: 2026
+    month: 12
+    number: "03"
+    doi: "10.5281/zenodo.25138283"
+    url: "https://doi.org/10.5281/zenodo.25138283"
