@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the specific monograph you relied on, using the metadata below."
-title: "Lotmini Research — Systems Monograph Series (#01–#03)"
+title: "Lotmini Research — Systems Monograph Series (#01–#03, #05)"
 abstract: >-
   Three product-agnostic systems monographs formalizing pre-mutation write governance for
   human–AI collaboration inside live structured workspaces. Monograph #01 specifies J. Lokman's
@@ -9,7 +9,10 @@ abstract: >-
   Dual-Engine model, separating deterministic Flow Pulse telemetry in native formula physics from
   scope-locked Lotmini STCC™ cognitive governance. Monograph #03 closes the loop with a
   self-reinforcing CRM architecture coupling rotational-thermal PPP / T-PPP telemetry to gated
-  agentic interventions.
+  agentic interventions. Monograph #05 (Version 1.4) specifies the 7 North Star Documents
+  relational documentary architecture — seven living operating documents across three altitudes
+  (1 Tactical · 3 Micro · 3 Macro) — governed by J. Lokman's STCC Loop™ and powered by the
+  Dual-Dimension MoP Kernel (Mixture of Philosophers × Mixture of Perspectives).
 type: report
 authors:
   - family-names: Lokman
@@ -31,6 +34,11 @@ keywords:
   - Flow Pulse
   - human–AI write governance
   - dual-engine CRM
+  - 7 North Star Documents
+  - MoP Kernel
+  - Mixture of Philosophers
+  - Mixture of Perspectives
+  - relational documentary architecture
   - Lotmini Research
 references:
   - type: report
@@ -74,3 +82,17 @@ references:
     number: "03"
     doi: "10.5281/zenodo.25138283"
     url: "https://doi.org/10.5281/zenodo.25138283"
+  - type: report
+    title: >-
+      The 7 North Star Documents & Dual-Dimension MoP Kernel: Relational Documentary Architecture
+      Inside CaptainFlos OS™ (Monograph #05, Version 1.4)
+    authors:
+      - family-names: Lokman
+        given-names: James
+        orcid: "https://orcid.org/0009-0006-9131-6546"
+    institution:
+      name: "Lotmini Research"
+    year: 2026
+    month: 12
+    number: "05"
+    url: "https://github.com/Lotmini/lotmini-research-monographs/blob/main/monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf"

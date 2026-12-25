@@ -6,14 +6,15 @@
 |---|---|
 | **Author** | James Lokman — [ORCID 0009-0006-9131-6546](https://orcid.org/0009-0006-9131-6546) |
 | **Research imprint** | Lotmini Research · Hong Kong SAR China · unincorporated independent systems research lab |
-| **Series** | Systems Monograph Series #01–#03 · all DOIs deposited on Zenodo |
+| **Series** | Systems Monograph Series #01–#03 · #05 · DOIs deposited on Zenodo (#05 deposit staged — DOI pending) |
 | **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — matches every Zenodo deposit |
 
-This repository holds the three publicly released monographs of the series as PDFs, each byte-identical
-to its Zenodo deposit and each carrying a permanent DOI. The monographs formalize one architecture
+This repository holds the publicly released monographs of the series as PDFs, each byte-identical
+to its Zenodo deposit and carrying a permanent DOI (#01–#03); Monograph #05 V1.4 is locked and
+deposit-staged, its DOI pending mint. The monographs formalize one architecture
 stack: **J. Lokman's STCC Loop™** as the pre-mutation write gate, the **True Dual-Engine** model that
 separates deterministic telemetry from agentic compute, and the closed-loop CRM reinforcement built on
-top of both. All three are specified product-agnostically; **CaptainFlos OS™ v1.0** serves as Reference
+top of both. All are specified product-agnostically; **CaptainFlos OS™ v1.0** serves as Reference
 Implementation v1.0, with its sheltered in-product avatar **Captain Flora** carrying zero ™.
 
 > **Reading order.** #01 defines the core state machine and its trademark provenance. #02 extends it
@@ -26,6 +27,9 @@ Implementation v1.0, with its sheltered in-product avatar **Captain Flora** carr
 | **01** | J. Lokman's STCC Loop — Trademark & Provenance Monograph | 5.0 | 2026-12-12 | 20 | [10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) | [`01-stcc-loop-trademark-and-provenance-monograph-v5.pdf`](monographs/01-stcc-loop-trademark-and-provenance-monograph-v5.pdf) |
 | **02** | The True Dual-Engine Autonomous Project Management Model | 5.0 | 2026-12-12 | 20 | [10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177) | [`02-true-dual-engine-autonomous-project-management-model-v5.pdf`](monographs/02-true-dual-engine-autonomous-project-management-model-v5.pdf) |
 | **03** | Self-Reinforcing Dual-Engine CRM Architecture | 4.0 | 2026-12-13 | 13 | [10.5281/zenodo.25138283](https://doi.org/10.5281/zenodo.25138283) | [`03-self-reinforcing-dual-engine-crm-architecture-v4.pdf`](monographs/03-self-reinforcing-dual-engine-crm-architecture-v4.pdf) |
+| **05** | The 7 North Star Documents & Dual-Dimension MoP Kernel | 1.4 | 2026-12-26 | 13 | *pending — Zenodo deposit staged* | [`05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf`](monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf) |
+
+> Monograph #04 is not published on this surface; the table lists the volumes released in this repository.
 
 ---
 
@@ -171,6 +175,53 @@ This paper formalizes a product-agnostic Self-Reinforcing Dual-Engine CRM Archit
 
 </details>
 
+## 4. Monograph #05 — The 7 North Star Documents & Dual-Dimension MoP Kernel
+
+**Version 1.4** · dated 2026-12-26 · 13 pp. · Zenodo DOI **pending** — PDF and deposit metadata locked; DOI backfilled on mint
+
+The relational documentary architecture of **CaptainFlos OS™**: the sheltered **7 North Star Documents** across three operating altitudes (1 Tactical · 3 Micro · 3 Macro), governed by **J. Lokman's STCC Loop™** and powered by the dual-dimension **MoP Kernel** (*Mixture of Philosophers × Mixture of Perspectives*).
+
+📄 **[Read the PDF](monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf)**
+
+<details>
+<summary><strong>Abstract</strong></summary>
+
+Most productivity tools promise clarity by giving you more pages — fifty templates, a hundred folders, and endless blank documents that look organized on day one and sit untouched by week three. Meanwhile, first-generation AI wrappers promise leverage by handing you an empty chat box and routing prompts across models without any shared operational memory or write discipline. For creators, solo founders, and SME leaders, the bottleneck has never been a shortage of notes or raw AI output; it is the silent gap between a real conversation, sound judgment, and verified execution.
+
+This monograph introduces the 7 North Star Documents and the Dual-Dimension MoP Kernel — a sheltered relational documentary architecture created by J. Lokman (Lotmini Research) inside CaptainFlos OS™, governed by STCC Loop™ (See → Think → Care → Commit) and coupled to zero-token Flow Pulse telemetry. Instead of scattering strategy and operations across isolated files, CaptainFlos OS™ connects seven living operational documents across three clear altitudes: Tactical daily momentum (1 document), Micro execution sprints (3 documents, anchored by an elastic, multi-focus Market Research lens that zooms smoothly across Daily ↔ Micro ↔ Macro), and Macro financial and strategic governance (3 documents).
+
+Powering every blueprint is the MoP Kernel, evolving across two complementary cognitive dimensions: Mixture of Philosophers (the canonical first-principles reasoning spine anchoring each document in proven decision science) paired with Mixture of Perspectives (dynamic three-to-six-lens enterprise scrutiny synthesized through one calm voice under the One Avatar, Zero Ensemble contract). Guided by Captain Flora's two-speed cadence (Hey Flora for fast clarity, Hey Captain for deep multi-lens stress-testing) and protected by a mandatory human Care Gate, raw signal enters once, compounds across the documentary spine, and ships cleanly across three landing lanes: native relational truth in Notion, heavy assets in Local / Google Drive, and draft-first execution to channels like YouTube, Social, Web, Discord, GitHub, Figma, HubSpot & beyond.
+
+Intellectual Property & Scholarly Keywords: 7 North Star Documents (Sheltered Concept); MoP Kernel; Mixture of Philosophers; Mixture of Perspectives; Relational Documentary Architecture; CaptainFlos OS™; STCC Loop™; J. Lokman's STCC Loop™; Lotmini STCC™; Elastic Research Lens; Pre-Mutation Care Gate; Deterministic Flow Pulse Telemetry; One Avatar Zero Ensemble; Single-Truth Control Plane; Multi-Endpoint Execution; 100-Day Compound Effect; Lotmini Research; Chloris OS™; Lotmini OS™; ORCID 0009-0006-9131-6546.
+
+</details>
+
+<details>
+<summary><strong>Formal scope</strong></summary>
+
+`7 North Star Documents (sheltered concept)` · `Three operating altitudes — 1 Tactical · 3 Micro · 3 Macro` · `Elastic Market Research lens (Daily ↔ Micro ↔ Macro)` · `Dual-Dimension MoP Kernel` · `Mixture of Philosophers × Mixture of Perspectives` · `One Avatar, Zero Ensemble` · `Two-Speed Readability Contract` · `Unified 4-Stage documentary spine` · `Pre-Mutation Care Gate` · `Engine 1 Flow Pulse ↔ Engine 2 STCC Loop™ coupling` · `One Vault, Three Landing Lanes` · `Three-Layer Collision-Safe Sheltering Matrix` · `100-Day Compound Effect`
+
+</details>
+
+<details>
+<summary><strong>BibTeX</strong></summary>
+
+```bibtex
+@techreport{lokman2026northstarmop,
+  author       = {Lokman, James},
+  title        = {The 7 North Star Documents \& Dual-Dimension MoP Kernel: Relational Documentary Architecture Inside CaptainFlos OS™ (Monograph #05, Version 1.4)},
+  institution  = {Lotmini Research},
+  type         = {Lotmini Research Systems Monograph},
+  number       = {05},
+  year         = 2026,
+  month        = dec,
+  url          = {https://github.com/Lotmini/lotmini-research-monographs/blob/main/monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf},
+  note         = {ORCID 0009-0006-9131-6546. Published under CC BY 4.0. Zenodo DOI pending.}
+}
+```
+
+</details>
+
 ---
 
 ## Citing the series
@@ -184,10 +235,10 @@ If a single entry point is required, cite the author's ORCID record as the serie
 ```bibtex
 @misc{lokman2026lotminiseries,
   author       = {Lokman, James},
-  title        = {Lotmini Research Systems Monograph Series (\#01--\#03)},
+  title        = {Lotmini Research Systems Monograph Series (\#01--\#03, \#05)},
   year         = 2026,
   howpublished = {Zenodo},
-  note         = {ORCID 0009-0006-9131-6546. Monographs \#01--\#03, CC BY 4.0.},
+  note         = {ORCID 0009-0006-9131-6546. Monographs \#01--\#03, \#05, CC BY 4.0.},
   url          = {https://orcid.org/0009-0006-9131-6546}
 }
 ```
@@ -215,23 +266,24 @@ lotmini-research-monographs/
 ├── NOTICE                                     <- copyright + trademark carve-out
 ├── PROVENANCE.md                              <- DOI <-> file integrity record
 ├── citations/
-│   └── lotmini-research-monographs.bib        <- all three BibTeX entries
+│   └── lotmini-research-monographs.bib        <- all BibTeX entries
 └── monographs/
     ├── 01-stcc-loop-trademark-and-provenance-monograph-v5.pdf
     ├── 02-true-dual-engine-autonomous-project-management-model-v5.pdf
-    └── 03-self-reinforcing-dual-engine-crm-architecture-v4.pdf
+    ├── 03-self-reinforcing-dual-engine-crm-architecture-v4.pdf
+    └── 05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf
 ```
 
 ## Scope of this repository
 
-This is a **publication surface only**. It contains the three released monograph PDFs and their
+This is a **publication surface only**. It contains the released monograph PDFs and their
 citation metadata. It intentionally does not contain the private reference-implementation codebase,
 internal runtime specifications, database schemas, or authoring sources. Monograph #03 is published
 as its academic Part I only.
 
 ## License
 
-Text and figures in all three monographs are released under
+Text and figures in all monographs on this surface are released under
 **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**,
 identical to the Zenodo deposits. You may share and adapt the material for any purpose, including
 commercially, provided you give appropriate credit to James Lokman, link to the license, and indicate
