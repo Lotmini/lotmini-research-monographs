@@ -95,4 +95,5 @@ references:
     year: 2026
     month: 12
     number: "05"
-    url: "https://github.com/Lotmini/lotmini-research-monographs/blob/main/monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf"
+    doi: "10.5281/zenodo.25639588"
+    url: "https://doi.org/10.5281/zenodo.25639588"

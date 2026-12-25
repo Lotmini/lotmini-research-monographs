@@ -6,12 +6,12 @@
 |---|---|
 | **Author** | James Lokman — [ORCID 0009-0006-9131-6546](https://orcid.org/0009-0006-9131-6546) |
 | **Research imprint** | Lotmini Research · Hong Kong SAR China · unincorporated independent systems research lab |
-| **Series** | Systems Monograph Series #01–#03 · #05 · DOIs deposited on Zenodo (#05 deposit staged — DOI pending) |
+| **Series** | Systems Monograph Series #01–#03 · #05 · all four volumes deposited on Zenodo |
 | **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — matches every Zenodo deposit |
 
 This repository holds the publicly released monographs of the series as PDFs, each byte-identical
-to its Zenodo deposit and carrying a permanent DOI (#01–#03); Monograph #05 V1.4 is locked and
-deposit-staged, its DOI pending mint. The monographs formalize one architecture
+to its Zenodo deposit and carrying a permanent DOI. Monograph #05 V1.4 is deposited at
+[10.5281/zenodo.25639588](https://doi.org/10.5281/zenodo.25639588). The monographs formalize one architecture
 stack: **J. Lokman's STCC Loop™** as the pre-mutation write gate, the **True Dual-Engine** model that
 separates deterministic telemetry from agentic compute, and the closed-loop CRM reinforcement built on
 top of both. All are specified product-agnostically; **CaptainFlos OS™ v1.0** serves as Reference
@@ -27,7 +27,7 @@ Implementation v1.0, with its sheltered in-product avatar **Captain Flora** carr
 | **01** | J. Lokman's STCC Loop — Trademark & Provenance Monograph | 5.0 | 2026-12-12 | 20 | [10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) | [`01-stcc-loop-trademark-and-provenance-monograph-v5.pdf`](monographs/01-stcc-loop-trademark-and-provenance-monograph-v5.pdf) |
 | **02** | The True Dual-Engine Autonomous Project Management Model | 5.0 | 2026-12-12 | 20 | [10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177) | [`02-true-dual-engine-autonomous-project-management-model-v5.pdf`](monographs/02-true-dual-engine-autonomous-project-management-model-v5.pdf) |
 | **03** | Self-Reinforcing Dual-Engine CRM Architecture | 4.0 | 2026-12-13 | 13 | [10.5281/zenodo.25138283](https://doi.org/10.5281/zenodo.25138283) | [`03-self-reinforcing-dual-engine-crm-architecture-v4.pdf`](monographs/03-self-reinforcing-dual-engine-crm-architecture-v4.pdf) |
-| **05** | The 7 North Star Documents & Dual-Dimension MoP Kernel | 1.4 | 2026-12-26 | 13 | *pending — Zenodo deposit staged* | [`05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf`](monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf) |
+| **05** | The 7 North Star Documents & Dual-Dimension MoP Kernel | 1.4 | 2026-12-26 | 13 | [10.5281/zenodo.25639588](https://doi.org/10.5281/zenodo.25639588) | [`05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf`](monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf) |
 
 > Monograph #04 is not published on this surface; the table lists the volumes released in this repository.
 
@@ -177,7 +177,9 @@ This paper formalizes a product-agnostic Self-Reinforcing Dual-Engine CRM Archit
 
 ## 4. Monograph #05 — The 7 North Star Documents & Dual-Dimension MoP Kernel
 
-**Version 1.4** · dated 2026-12-26 · 13 pp. · Zenodo DOI **pending** — PDF and deposit metadata locked; DOI backfilled on mint
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639588.svg)](https://doi.org/10.5281/zenodo.25639588)
+
+**Version 1.4** · published 2026-12-26 · 13 pp. · DOI [10.5281/zenodo.25639588](https://doi.org/10.5281/zenodo.25639588) · concept DOI [10.5281/zenodo.25639587](https://doi.org/10.5281/zenodo.25639587)
 
 The relational documentary architecture of **CaptainFlos OS™**: the sheltered **7 North Star Documents** across three operating altitudes (1 Tactical · 3 Micro · 3 Macro), governed by **J. Lokman's STCC Loop™** and powered by the dual-dimension **MoP Kernel** (*Mixture of Philosophers × Mixture of Perspectives*).
 
@@ -215,8 +217,9 @@ Intellectual Property & Scholarly Keywords: 7 North Star Documents (Sheltered Co
   number       = {05},
   year         = 2026,
   month        = dec,
-  url          = {https://github.com/Lotmini/lotmini-research-monographs/blob/main/monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf},
-  note         = {ORCID 0009-0006-9131-6546. Published under CC BY 4.0. Zenodo DOI pending.}
+  doi          = {10.5281/zenodo.25639588},
+  url          = {https://doi.org/10.5281/zenodo.25639588},
+  note         = {ORCID 0009-0006-9131-6546. Published under CC BY 4.0.}
 }
 ```
 

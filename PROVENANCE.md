@@ -2,16 +2,16 @@
 
 Every PDF in `monographs/` is byte-identical to the file published inside its Zenodo deposit.
 Hashes below were computed locally and cross-verified against a fresh download from the Zenodo
-record before this repository was staged. Monograph #05 V1.4 is locked and staged for deposit; its
-row records the staged file hash and is confirmed against the Zenodo record once the deposit is
-published and its DOI minted.
+record before this repository was staged. Monograph #05 V1.4 was published on 2026-12-26 and its
+row was confirmed against the Zenodo record (MD5 `bca34ca4e68b55464edc6ee805467197`, 251,097 bytes)
+and a fresh download of the deposited file.
 
 | # | Local file | Zenodo record | SHA-256 | Bytes | Verified |
 |---|---|---|---|---|---|
 | 01 | `01-stcc-loop-trademark-and-provenance-monograph-v5.pdf` | [10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) | `eb561dc715dc103ef6a234916ce243b094132e851b90c09e1448b56a3c91ef97` | 375,923 | identical |
 | 02 | `02-true-dual-engine-autonomous-project-management-model-v5.pdf` | [10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177) | `34e5dfaaadbf1e73c66c8ae9afd61f5ae282ef45f9ee5c2cc319b5550df61bcb` | 438,459 | identical |
 | 03 | `03-self-reinforcing-dual-engine-crm-architecture-v4.pdf` | [10.5281/zenodo.25138283](https://doi.org/10.5281/zenodo.25138283) | `ab38b65cd74364d83d81233d3b049537531dbd268cf797b8d2da98e12cec93f2` | 259,427 | identical |
-| 05 | `05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf` | *pending — deposit staged 2026-12-26* | `a5682c4b45034c2ff740b7fc241b22f488d1a5d5f5f61b50d0420d70ea1ab85f` | 251,097 | staged — byte-identical to the locked master |
+| 05 | `05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf` | [10.5281/zenodo.25639588](https://doi.org/10.5281/zenodo.25639588) | `a5682c4b45034c2ff740b7fc241b22f488d1a5d5f5f61b50d0420d70ea1ab85f` | 251,097 | identical |
 
 ## Concept DOIs (version-independent)
 
@@ -20,7 +20,7 @@ published and its DOI minted.
 | 01 | [10.5281/zenodo.25137985](https://doi.org/10.5281/zenodo.25137985) | J. Lokman's STCC Loop — Trademark & Provenance |
 | 02 | [10.5281/zenodo.25138176](https://doi.org/10.5281/zenodo.25138176) | True Dual-Engine Autonomous Project Management Model |
 | 03 | [10.5281/zenodo.25138282](https://doi.org/10.5281/zenodo.25138282) | Self-Reinforcing Dual-Engine CRM Architecture |
-| 05 | *pending* | The 7 North Star Documents & Dual-Dimension MoP Kernel |
+| 05 | [10.5281/zenodo.25639587](https://doi.org/10.5281/zenodo.25639587) | The 7 North Star Documents & Dual-Dimension MoP Kernel |
 
 ## How to verify a file yourself
 
@@ -43,4 +43,4 @@ curl -s "https://zenodo.org/records/<record-id>/files/<filename>?download=1" | s
 | Imprint | Lotmini Research, Hong Kong SAR China |
 | Resource type | Publication |
 | License | CC BY 4.0 |
-| Deposit dates | 2026-12-12 (#01, #02) · 2026-12-13 (#03) · 2026-12-26 (#05 staged) |
+| Deposit dates | 2026-12-12 (#01, #02) · 2026-12-13 (#03) · 2026-12-26 (#05) |
