@@ -41,6 +41,6 @@ curl -s "https://zenodo.org/records/<record-id>/files/<filename>?download=1" | s
 | Creator | Lokman, James |
 | ORCID | [0009-0006-9131-6546](https://orcid.org/0009-0006-9131-6546) |
 | Imprint | Lotmini Research, Hong Kong SAR China |
-| Resource type | Publication |
+| Resource type | Publication · **Preprint** (subtype — series parity with #01–#03) |
 | License | CC BY 4.0 |
 | Deposit dates | 2026-12-12 (#01, #02) · 2026-12-13 (#03) · 2026-12-26 (#05) |
